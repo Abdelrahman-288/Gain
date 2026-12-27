@@ -129,3 +129,7 @@ Needs Node.js 20.19 or newer.
 | `npm run dist` | Build the installer into `dist` |
 
 iPhone photos are read with [libheif](https://github.com/strukturag/libheif) (LGPL-3.0), through `heic-decode`.
+
+## License
+
+[MIT](LICENSE)

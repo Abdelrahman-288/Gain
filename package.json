@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Personal muscle-building coach",
   "author": "Gain",
+  "license": "MIT",
   "private": true,
   "main": "out/main/index.js",
   "scripts": {
